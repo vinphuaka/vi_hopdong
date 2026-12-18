@@ -1,0 +1,16 @@
+# Thư mục cài đặt gói & bản build
+node_modules/
+dist/
+.vite/
+
+# Biến môi trường & tệp nhật ký
+.env
+.env.local
+.env.*.local
+*.log
+
+# Hệ điều hành & trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
